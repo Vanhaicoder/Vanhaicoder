@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Le Van Hai — Full-stack Developer</title>
+  <desc id="desc">Thoughtful interfaces. Reliable systems. A dark editorial banner with mint accents and a layered interface illustration.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#151D2B"/>
+      <stop offset="1" stop-color="#0C121D"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#202D3C"/>
+      <stop offset="1" stop-color="#131E2C"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#A9C3CD" stroke-opacity=".055"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="1200" height="400" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1200" height="400" fill="url(#background)"/>
+    <rect x="817" width="383" height="400" fill="url(#grid)"/>
+    <path d="M817 48V352" stroke="#354354" stroke-opacity=".65"/>
+    <rect x="64" y="49" width="8" height="8" rx="2" fill="#8AE6C4"/>
+    <text x="87" y="58" fill="#AFBECC" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1">@VANHAICODER / FULL-STACK DEVELOPER</text>
+    <text x="59" y="168" fill="#F1F5F7" font-family="'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-4">LE VAN HAI<tspan fill="#8AE6C4">.</tspan></text>
+    <text x="64" y="236" fill="#D8E1E8" font-family="'Segoe UI', Arial, sans-serif" font-size="35" font-weight="400" letter-spacing="-.7">Thoughtful interfaces.</text>
+    <text x="64" y="282" fill="#8AE6C4" font-family="'Segoe UI', Arial, sans-serif" font-size="35" font-weight="400" letter-spacing="-.7">Reliable systems.</text>
+    <path d="M64 328H104" stroke="#8AE6C4" stroke-width="2"/>
+    <text x="119" y="333" fill="#8E9EAF" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.8">DESIGN + ENGINEERING</text>
+    <g fill="none" stroke="#53706E" stroke-width="1.3">
+      <path d="M860 308H889Q902 308 902 295V277"/>
+      <path d="M1082 106V87Q1082 75 1094 75H1121"/>
+      <circle cx="858" cy="308" r="4" fill="#0F1723"/>
+      <circle cx="1126" cy="75" r="4" fill="#8AE6C4" stroke="#8AE6C4"/>
+    </g>
+    <rect x="902" y="97" width="214" height="174" rx="13" fill="#17232F" stroke="#344755"/>
+    <rect x="883" y="119" width="214" height="174" rx="13" fill="#14202D" stroke="#40525C"/>
+    <rect x="863" y="141" width="214" height="174" rx="13" fill="url(#panel)" stroke="#6A8A88"/>
+    <path d="M863 179H1077" stroke="#3A4B58"/>
+    <circle cx="882" cy="160" r="3.2" fill="#8AE6C4"/>
+    <circle cx="895" cy="160" r="3.2" fill="#526477"/>
+    <circle cx="908" cy="160" r="3.2" fill="#526477"/>
+    <rect x="883" y="199" width="62" height="95" rx="5" fill="#8AE6C4" fill-opacity=".08" stroke="#8AE6C4" stroke-opacity=".25"/>
+    <path d="M896 216H930M896 228H920M896 240H925" stroke="#8AE6C4" stroke-opacity=".66" stroke-width="3" stroke-linecap="round"/>
+    <rect x="960" y="200" width="96" height="11" rx="3" fill="#C0D2D9" fill-opacity=".9"/>
+    <rect x="960" y="221" width="72" height="5" rx="2" fill="#697F92"/>
+    <rect x="960" y="233" width="90" height="5" rx="2" fill="#697F92" fill-opacity=".6"/>
+    <path d="M975 259L966 269L975 279M1032 259L1041 269L1032 279M1011 256L996 282" fill="none" stroke="#8AE6C4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M909 343H1037" stroke="#354757"/>
+    <circle cx="973" cy="343" r="3" fill="#8AE6C4"/>
+    <rect x=".5" y=".5" width="1199" height="399" rx="21.5" fill="none" stroke="#3E4C5C" stroke-opacity=".55"/>
+  </g>
+</svg>
