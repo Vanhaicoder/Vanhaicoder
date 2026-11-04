@@ -1,87 +1,123 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Le Van Hai — Full-stack Developer. Thoughtful interfaces. Reliable systems." src="./assets/hero-light.svg" width="1200">
-</picture>
+<p align="center">
+  <img src="./assets/banner-v2.png" width="1000" alt="Le Van Hai — Full-stack Developer. Design · Build · Ship. Pixel-art sunset over a forest and mountain river.">
+</p>
 
-# Hi, I'm Hai.
+<h1 align="center">Hi there, I'm Hai 👋</h1>
 
-**Full-stack Developer · UI-minded Builder · Founder of VHC DevStack**  
-Ho Chi Minh City, Vietnam · [Email me](mailto:haihai23112004@gmail.com)
+<h3 align="center">Full-stack Developer · UI-minded Builder · Founder of VHC DevStack</h3>
 
-I build web and mobile software around real business workflows, from responsive interfaces to APIs, databases, and production deployment. My core stack is **Laravel, Spring Boot, React, and Next.js**.
+<p align="center">
+  I turn real business workflows into thoughtful web and mobile products.<br>
+  From responsive interfaces to APIs, databases and production delivery.<br>
+  <b>Based in Ho Chi Minh City, Vietnam.</b>
+</p>
 
-At **VHC DevStack**, I work with clients on requirements, UI/UX direction, development, and delivery. I care about how a product feels to use and how reliably it works behind the scenes.
+<p align="center">
+  <a href="https://github.com/Vanhaicoder"><img src="https://img.shields.io/badge/GITHUB-232536?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="mailto:haihai23112004@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-ECA885?style=for-the-badge&amp;logo=gmail&amp;logoColor=171627" alt="Email Le Van Hai"></a>
+</p>
 
-[Selected work](#selected-work) · [Tech stack](#tech-stack) · [How I build](#how-i-build) · [Let's connect](#lets-connect)
+<p align="center">
+  <a href="#my-tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#things-ive-built">Selected Work</a> &nbsp;·&nbsp;
+  <a href="#public-github-activity">GitHub Activity</a>
+</p>
 
-## Selected work
+<br>
 
-### 01 / TRIRUTO Digital Ecosystem
+<h2 align="center">My Tech Stack</h2>
 
-**Business & clinical operations · Full-stack development and system operations**
+<p align="center"><b>Languages & Frontend</b></p>
 
-Built and operated a connected ecosystem spanning a public website, CRM, booking, e-commerce, real-time chat, and a staff attendance app. Developed clinical reporting workflows with PDF generation, customer document storage, and integrations for payments, shipping, and messaging.
+<p align="center">
+  <img src="./assets/stack-languages.svg" width="320" alt="Languages: PHP, Java, JavaScript, TypeScript">
+  &nbsp;
+  <img src="./assets/stack-frontend.svg" width="320" alt="Frontend and mobile: React, Next.js, Tailwind CSS, Expo">
+</p>
 
-`Laravel` `Next.js` `TypeScript` `MySQL` `React Native / Expo` `WebSockets`
+<p align="center"><b>Backend, Data & Delivery</b></p>
 
-### 02 / OmniMart
+<p align="center">
+  <img src="./assets/stack-backend.svg" width="400" alt="Backend and databases: Laravel, Spring Boot, MySQL, PostgreSQL, SQL Server">
+  &nbsp;
+  <img src="./assets/stack-tools.svg" width="320" alt="Tools and delivery: Git, GitLab, Postman, Vercel">
+</p>
 
-**Omnichannel commerce · Full-stack development · Private source code**
+<p align="center"><sub>Also working with React Native · Ant Design · Bootstrap · REST APIs · JWT / Sanctum · RBAC · WebSockets</sub></p>
 
-Developed an omnichannel retail platform across web, mobile, and an admin dashboard. Built POS, loyalty, delivery-zone detection, OAuth/JWT authentication, real-time notifications, and an integrated AI chatbot.
+<br>
 
-`Java` `Spring Boot` `React / Next.js` `PostgreSQL` `React Native`
+<h2 align="center">Things I've Built</h2>
 
-### 03 / HR-CONNECT
+<p align="center">Products shaped around real people, real workflows and day-to-day operations.</p>
 
-**HR expert services · Full-stack development · Team of 4**
-
-Developed user management, expert matching, and service workflows for an on-demand HR expert platform. Built Laravel APIs and responsive React interfaces, collaborating with the team to turn business requirements into working features.
-
-`Laravel` `React` `SQL Server` `REST APIs`
-
-## Tech stack
-
-**Languages**  
-`PHP` `Java` `JavaScript` `TypeScript`
-
-**Interfaces & mobile**  
-`React` `Next.js` `React Native` `Expo` `HTML / CSS` `Tailwind CSS` `Ant Design` `Bootstrap`
-
-**Backend & data**  
-`Laravel` `Spring Boot` `MySQL` `PostgreSQL` `SQL Server` `REST APIs` `JWT / Sanctum` `RBAC`
-
-**Tools & delivery**  
-`Git` `GitLab` `Postman` `Vercel` `cPanel` `Queue jobs` `Scheduled tasks`
+<p align="center">
+  <img src="./assets/project-triruto.svg" width="350" alt="TRIRUTO: CRM, booking, e-commerce, clinical reporting and a staff attendance app. Laravel, Next.js and Expo.">
+  &nbsp;
+  <img src="./assets/project-omnimart.svg" width="350" alt="OmniMart: omnichannel retail across web and mobile, with POS, loyalty and delivery. Spring Boot, React and PostgreSQL. Private source code.">
+</p>
+<p align="center">
+  <img src="./assets/project-hrconnect.svg" width="350" alt="HR-CONNECT: HR expert matching, user management and service workflows. Laravel, React and SQL Server. Team of four.">
+</p>
 
 <details>
-<summary>Integrations I've worked with</summary>
+<summary><b>Behind the projects — my role & contributions</b></summary>
 
-VNPAY · GHN · Zalo OA · Google Drive API · Cloudinary · WebSockets / Pusher · Google OAuth · TinyMCE · Gemini AI
+### TRIRUTO Digital Ecosystem
+
+**Full-stack Developer & System Operator**
+
+Built and operated a connected ecosystem: public website, CRM, booking, e-commerce, real-time chat, staff attendance, internal training and clinical reporting. Developed PDF workflows and integrated payments, shipping, messaging and document storage.
+
+**Stack:** Laravel · Next.js · TypeScript · MySQL · React Native / Expo · WebSockets
+
+### OmniMart
+
+**Full-stack Developer · Private source code**
+
+Developed an omnichannel retail platform across web, mobile and an admin dashboard. Built POS, loyalty, delivery-zone detection, OAuth/JWT authentication, real-time notifications and an integrated AI chatbot.
+
+**Stack:** Spring Boot · React / Next.js · PostgreSQL · React Native
+
+### HR-CONNECT
+
+**Full-stack Developer · Team of 4**
+
+Developed user management, HR expert matching and service workflows. Built Laravel APIs and responsive React interfaces in collaboration with the team.
+
+**Stack:** Laravel · React · SQL Server · REST APIs
 
 </details>
 
-## How I build
+<br>
 
-- **Start with the workflow.** Understand the people, business rules, and tasks the product needs to support.
-- **Make the interface clear.** Turn complex operations into responsive screens and practical user flows.
-- **Connect the whole system.** Build APIs, access control, and data models that support the frontend and its integrations.
-- **Own the delivery.** Follow through on deployment, troubleshooting, maintenance, and ongoing operation.
+<h2 align="center">Public GitHub Activity</h2>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vanhaicoder&amp;theme=tokyonight" width="370" alt="Live public GitHub statistics for Vanhaicoder">
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vanhaicoder&amp;theme=tokyonight" width="370" alt="Languages across public GitHub repositories, not a skill rating">
+</p>
+
+<p align="center"><sub>Public repositories only. Most of my commercial work is maintained in private repositories.<br>Language charts reflect public code, not my overall skill set.</sub></p>
 
 <details>
-<summary>More experience & education</summary>
+<summary><b>Experience, integrations & education</b></summary>
 
-- **VHC DevStack — Founder & Operator:** client communication, solution planning, UI/UX direction, and development coordination.
-- **Freelance Full-stack Developer:** web applications and business systems, from requirements through maintenance.
-- **VietABank, via ITECHCO — Backend Developer:** APIs, authentication, role-based access, and data structures for coaching and mentoring workflows.
-- **ABB Bank, via ITECHCO — Backend Developer:** HRM/LMS integration, validation, and bidirectional data synchronization.
+- **VHC DevStack — Founder & Operator:** client communication, requirements, UI/UX direction, solution planning and development coordination.
+- **Freelance Full-stack Developer:** business software from requirements through deployment and maintenance.
+- **VietABank, via ITECHCO — Backend Developer:** APIs, authentication, role-based access and data structures for coaching and mentoring workflows.
+- **ABB Bank, via ITECHCO — Backend Developer:** HRM/LMS integration, validation and bidirectional synchronization.
+- **Integrations:** VNPAY · GHN · Zalo OA · Google Drive API · Cloudinary · WebSockets / Pusher · Google OAuth · TinyMCE · Gemini AI.
 - **Education:** Information Technology, Ho Chi Minh City College of Industry and Trade (2022–2025).
 
 </details>
 
-## Let's connect
+<br>
 
-Have a web, mobile, or business software project in mind? Let's talk about the workflow and what it needs to become.
+<h3 align="center">Good interfaces. Solid systems. Thoughtful delivery.</h3>
 
-**[haihai23112004@gmail.com](mailto:haihai23112004@gmail.com)** · [GitHub](https://github.com/Vanhaicoder)
+<p align="center">
+  Have something in mind? <b><a href="mailto:haihai23112004@gmail.com">Let's build it together.</a></b><br>
+  <sub>Design · Build · Ship — from Vietnam 🇻🇳</sub>
+</p>
