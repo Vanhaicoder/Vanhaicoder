@@ -1,123 +1,220 @@
-<p align="center">
-  <img src="./assets/banner-v2.png" width="1000" alt="Le Van Hai — Full-stack Developer. Design · Build · Ship. Pixel-art sunset over a forest and mountain river.">
-</p>
+<picture>
+  <img src="./assets/banner.webp" width="100%" alt="Le Van Hai, lập trình viên full-stack, xây dựng sản phẩm cùng VHC DevStack.">
+</picture>
 
-<h1 align="center">Hi there, I'm Hai 👋</h1>
+**Lập trình viên full-stack tại TP. Hồ Chí Minh, phát triển sản phẩm dưới thương hiệu VHC DevStack.**
 
-<h3 align="center">Full-stack Developer · UI-minded Builder · Founder of VHC DevStack</h3>
+Mình là Hai. Cùng đội ngũ VHC DevStack, mình xây dựng website, ứng dụng di động và phần mềm quản lý theo đúng quy trình của từng doanh nghiệp, phụ trách trọn vẹn từ phân tích nghiệp vụ, thiết kế, lập trình đến triển khai và bảo trì.
 
-<p align="center">
-  I turn real business workflows into thoughtful web and mobile products.<br>
-  From responsive interfaces to APIs, databases and production delivery.<br>
-  <b>Based in Ho Chi Minh City, Vietnam.</b>
-</p>
+## Công nghệ mình sử dụng
 
-<p align="center">
-  <a href="https://github.com/Vanhaicoder"><img src="https://img.shields.io/badge/GITHUB-232536?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
-  <a href="mailto:haihai23112004@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-ECA885?style=for-the-badge&amp;logo=gmail&amp;logoColor=171627" alt="Email Le Van Hai"></a>
-</p>
+<picture>
+  <img src="./assets/tech-board.svg" width="100%" alt="Bo mạch công nghệ. Giao diện: TypeScript, JavaScript, React, Next.js, Tailwind, Expo. API: PHP, Laravel, Java, Spring Boot. Dữ liệu: MySQL, PostgreSQL, SQL Server. Triển khai: Git, GitLab, Postman, Vercel.">
+</picture>
 
-<p align="center">
-  <a href="#my-tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#things-ive-built">Selected Work</a> &nbsp;·&nbsp;
-  <a href="#public-github-activity">GitHub Activity</a>
-</p>
+**Công nghệ bổ trợ**
 
-<br>
+<picture><img src="./assets/chip-react-native.svg" height="34" alt="React Native"></picture>
+<picture><img src="./assets/chip-ant-design.svg" height="34" alt="Ant Design"></picture>
+<picture><img src="./assets/chip-bootstrap.svg" height="34" alt="Bootstrap"></picture>
+<picture><img src="./assets/chip-rest-api.svg" height="34" alt="REST API"></picture>
+<picture><img src="./assets/chip-websocket.svg" height="34" alt="WebSocket"></picture>
+<picture><img src="./assets/chip-jwt.svg" height="34" alt="JWT"></picture>
+<picture><img src="./assets/chip-sanctum.svg" height="34" alt="Laravel Sanctum"></picture>
+<picture><img src="./assets/chip-rbac.svg" height="34" alt="RBAC"></picture>
 
-<h2 align="center">My Tech Stack</h2>
+**Dịch vụ và công cụ đã tích hợp**
 
-<p align="center"><b>Languages & Frontend</b></p>
+<picture><img src="./assets/chip-vnpay.svg" height="34" alt="VNPAY"></picture>
+<picture><img src="./assets/chip-ghn.svg" height="34" alt="GHN"></picture>
+<picture><img src="./assets/chip-zalo-oa.svg" height="34" alt="Zalo OA"></picture>
+<picture><img src="./assets/chip-google-drive.svg" height="34" alt="Google Drive"></picture>
+<picture><img src="./assets/chip-google-oauth.svg" height="34" alt="Google OAuth"></picture>
+<picture><img src="./assets/chip-cloudinary.svg" height="34" alt="Cloudinary"></picture>
+<picture><img src="./assets/chip-pusher.svg" height="34" alt="Pusher"></picture>
+<picture><img src="./assets/chip-tinymce.svg" height="34" alt="TinyMCE"></picture>
+<picture><img src="./assets/chip-gemini.svg" height="34" alt="Gemini"></picture>
 
-<p align="center">
-  <img src="./assets/stack-languages.svg" width="320" alt="Languages: PHP, Java, JavaScript, TypeScript">
-  &nbsp;
-  <img src="./assets/stack-frontend.svg" width="320" alt="Frontend and mobile: React, Next.js, Tailwind CSS, Expo">
-</p>
+## Công nghệ và dịch vụ
 
-<p align="center"><b>Backend, Data & Delivery</b></p>
+<table>
+<thead>
+<tr><th align="left" width="376">Lĩnh vực và công nghệ</th><th align="left" width="470">Hạng mục mình nhận làm</th></tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
 
-<p align="center">
-  <img src="./assets/stack-backend.svg" width="400" alt="Backend and databases: Laravel, Spring Boot, MySQL, PostgreSQL, SQL Server">
-  &nbsp;
-  <img src="./assets/stack-tools.svg" width="320" alt="Tools and delivery: Git, GitLab, Postman, Vercel">
-</p>
+**Website và ứng dụng web**
 
-<p align="center"><sub>Also working with React Native · Ant Design · Bootstrap · REST APIs · JWT / Sanctum · RBAC · WebSockets</sub></p>
+<picture><img src="./assets/chip-react.svg" height="28" alt="React"></picture>
+<picture><img src="./assets/chip-nextjs.svg" height="28" alt="Next.js"></picture>
+<picture><img src="./assets/chip-typescript.svg" height="28" alt="TypeScript"></picture>
 
-<br>
+</td>
+<td valign="top">
 
-<h2 align="center">Things I've Built</h2>
+- [x] Landing page
+- [x] Website doanh nghiệp
+- [x] Cửa hàng trực tuyến
+- [x] Trang quản trị
 
-<p align="center">Products shaped around real people, real workflows and day-to-day operations.</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-<p align="center">
-  <img src="./assets/project-triruto.svg" width="350" alt="TRIRUTO: CRM, booking, e-commerce, clinical reporting and a staff attendance app. Laravel, Next.js and Expo.">
-  &nbsp;
-  <img src="./assets/project-omnimart.svg" width="350" alt="OmniMart: omnichannel retail across web and mobile, with POS, loyalty and delivery. Spring Boot, React and PostgreSQL. Private source code.">
-</p>
-<p align="center">
-  <img src="./assets/project-hrconnect.svg" width="350" alt="HR-CONNECT: HR expert matching, user management and service workflows. Laravel, React and SQL Server. Team of four.">
-</p>
+**Ứng dụng iOS và Android**
 
-<details>
-<summary><b>Behind the projects — my role & contributions</b></summary>
+<picture><img src="./assets/chip-react-native.svg" height="28" alt="React Native"></picture>
+<picture><img src="./assets/chip-expo.svg" height="28" alt="Expo"></picture>
 
-### TRIRUTO Digital Ecosystem
+</td>
+<td valign="top">
 
-**Full-stack Developer & System Operator**
+- [x] Ứng dụng đặt lịch
+- [x] Ứng dụng mua hàng
+- [x] Ứng dụng chấm công
+- [x] Tích hợp định vị và thông báo đẩy
 
-Built and operated a connected ecosystem: public website, CRM, booking, e-commerce, real-time chat, staff attendance, internal training and clinical reporting. Developed PDF workflows and integrated payments, shipping, messaging and document storage.
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-**Stack:** Laravel · Next.js · TypeScript · MySQL · React Native / Expo · WebSockets
+**Phần mềm quản lý**
 
-### OmniMart
+<picture><img src="./assets/chip-laravel.svg" height="28" alt="Laravel"></picture>
+<picture><img src="./assets/chip-react.svg" height="28" alt="React"></picture>
+<picture><img src="./assets/chip-mysql.svg" height="28" alt="MySQL"></picture>
 
-**Full-stack Developer · Private source code**
+</td>
+<td valign="top">
 
-Developed an omnichannel retail platform across web, mobile and an admin dashboard. Built POS, loyalty, delivery-zone detection, OAuth/JWT authentication, real-time notifications and an integrated AI chatbot.
+- [x] Quản lý khách hàng (CRM)
+- [x] Bán hàng tại quầy (POS)
+- [x] Quản lý nhân sự
+- [x] Đào tạo nội bộ
 
-**Stack:** Spring Boot · React / Next.js · PostgreSQL · React Native
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-### HR-CONNECT
+**Backend và API**
 
-**Full-stack Developer · Team of 4**
+<picture><img src="./assets/chip-php.svg" height="28" alt="PHP"></picture>
+<picture><img src="./assets/chip-laravel.svg" height="28" alt="Laravel"></picture>
+<picture><img src="./assets/chip-java.svg" height="28" alt="Java"></picture>
+<picture><img src="./assets/chip-spring-boot.svg" height="28" alt="Spring Boot"></picture>
 
-Developed user management, HR expert matching and service workflows. Built Laravel APIs and responsive React interfaces in collaboration with the team.
+</td>
+<td valign="top">
 
-**Stack:** Laravel · React · SQL Server · REST APIs
+- [x] REST API cho web và ứng dụng di động
+- [x] Tích hợp đăng nhập
+- [x] Phân quyền theo vai trò
 
-</details>
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-<br>
+**Cơ sở dữ liệu và báo cáo**
 
-<h2 align="center">Public GitHub Activity</h2>
+<picture><img src="./assets/chip-mysql.svg" height="28" alt="MySQL"></picture>
+<picture><img src="./assets/chip-postgresql.svg" height="28" alt="PostgreSQL"></picture>
+<picture><img src="./assets/chip-sql-server.svg" height="28" alt="SQL Server"></picture>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vanhaicoder&amp;theme=tokyonight" width="370" alt="Live public GitHub statistics for Vanhaicoder">
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vanhaicoder&amp;theme=tokyonight" width="370" alt="Languages across public GitHub repositories, not a skill rating">
-</p>
+</td>
+<td valign="top">
 
-<p align="center"><sub>Public repositories only. Most of my commercial work is maintained in private repositories.<br>Language charts reflect public code, not my overall skill set.</sub></p>
+- [x] Thiết kế cơ sở dữ liệu
+- [x] Đồng bộ giữa các hệ thống
+- [x] Bảng thống kê
+- [x] Xuất báo cáo PDF
 
-<details>
-<summary><b>Experience, integrations & education</b></summary>
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-- **VHC DevStack — Founder & Operator:** client communication, requirements, UI/UX direction, solution planning and development coordination.
-- **Freelance Full-stack Developer:** business software from requirements through deployment and maintenance.
-- **VietABank, via ITECHCO — Backend Developer:** APIs, authentication, role-based access and data structures for coaching and mentoring workflows.
-- **ABB Bank, via ITECHCO — Backend Developer:** HRM/LMS integration, validation and bidirectional synchronization.
-- **Integrations:** VNPAY · GHN · Zalo OA · Google Drive API · Cloudinary · WebSockets / Pusher · Google OAuth · TinyMCE · Gemini AI.
-- **Education:** Information Technology, Ho Chi Minh City College of Industry and Trade (2022–2025).
+**Tích hợp và tự động hóa**
 
-</details>
+<picture><img src="./assets/chip-webhook.svg" height="28" alt="Webhook"></picture>
+<picture><img src="./assets/chip-vnpay.svg" height="28" alt="VNPAY"></picture>
+<picture><img src="./assets/chip-ghn.svg" height="28" alt="GHN"></picture>
 
-<br>
+</td>
+<td valign="top">
 
-<h3 align="center">Good interfaces. Solid systems. Thoughtful delivery.</h3>
+- [x] Kết nối cổng thanh toán
+- [x] Tự động tạo vận đơn
+- [x] Cập nhật trạng thái giao hàng
 
-<p align="center">
-  Have something in mind? <b><a href="mailto:haihai23112004@gmail.com">Let's build it together.</a></b><br>
-  <sub>Design · Build · Ship — from Vietnam 🇻🇳</sub>
-</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Chat và trợ lý AI**
+
+<picture><img src="./assets/chip-websocket.svg" height="28" alt="WebSocket"></picture>
+<picture><img src="./assets/chip-zalo-oa.svg" height="28" alt="Zalo OA"></picture>
+<picture><img src="./assets/chip-gemini.svg" height="28" alt="Gemini"></picture>
+
+</td>
+<td valign="top">
+
+- [x] Chat trực tuyến
+- [x] Gửi thông báo qua Zalo
+- [x] Chatbot tư vấn khách hàng
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Triển khai và bảo trì**
+
+<picture><img src="./assets/chip-git.svg" height="28" alt="Git"></picture>
+<picture><img src="./assets/chip-vercel.svg" height="28" alt="Vercel"></picture>
+<picture><img src="./assets/chip-ubuntu.svg" height="28" alt="Ubuntu"></picture>
+
+</td>
+<td valign="top">
+
+- [x] Đưa website và API lên máy chủ
+- [x] Cấu hình tên miền
+- [x] Sửa lỗi và nâng cấp phần mềm
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## Quy trình làm việc
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/process-mobile.svg">
+  <img src="./assets/process.svg" width="100%" alt="Quy trình làm việc. 1. Khảo sát: Tìm hiểu cách đội ngũ đang làm việc và bước nào tốn thời gian nhất. Bạn nhận được: Danh sách yêu cầu và phạm vi công việc. 2. Thiết kế: Thống nhất tính năng, giao diện và dữ liệu cần lưu trước khi viết code. Bạn nhận được: Bản thiết kế giao diện và cơ sở dữ liệu. 3. Phát triển: Viết API và xây dựng giao diện cho từng nhóm người dùng. Bạn nhận được: Bản chạy thử để góp ý theo từng phần. 4. Bàn giao: Đưa hệ thống lên máy chủ và kiểm tra các thao tác chính. Bạn nhận được: Hệ thống chạy thật, sẵn sàng sử dụng. 5. Bảo trì: Sửa lỗi và cập nhật tính năng khi quy trình thay đổi. Bạn nhận được: Hỗ trợ kỹ thuật sau bàn giao.">
+</picture>
+
+## Kinh nghiệm làm việc
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/experience-mobile.svg">
+  <img src="./assets/experience.svg" width="100%" alt="Kinh nghiệm làm việc. VHC DevStack, Thương hiệu cá nhân và đội ngũ phát triển phần mềm: Phân tích yêu cầu cùng khách hàng; Đề xuất giải pháp kỹ thuật; Định hướng UI/UX; Điều phối phát triển sản phẩm. Freelance, Lập trình viên full-stack: Phát triển phần mềm theo yêu cầu của doanh nghiệp; Theo dự án từ khảo sát quy trình đến triển khai, bảo trì. VietABank (qua ITECHCO), Lập trình viên backend: Thiết kế mô hình dữ liệu, viết API cho chương trình coaching và mentoring; Triển khai xác thực và phân quyền theo vai trò. ABB Bank (qua ITECHCO), Lập trình viên backend: Tích hợp HRM với LMS, đồng bộ dữ liệu hai chiều; Kiểm tra tính nhất quán của dữ liệu.">
+</picture>
+
+## Liên hệ và trao đổi dự án
+
+Bạn cứ gửi mình vài dòng về công việc cần giải quyết, ai sẽ dùng phần mềm và bước nào đang mất nhiều thời gian nhất. Cần trao đổi nhanh, bạn gọi hoặc nhắn Zalo số **0862 181 143**.
+
+<picture><img src="./assets/contact-hotline.svg" width="170" alt="Hotline 0862 181 143"></picture>
+<a href="https://zalo.me/0862181143"><img src="./assets/contact-zalo.svg" width="170" alt="Zalo 0862 181 143"></a>
+<a href="https://t.me/vhcdevstack"><img src="./assets/contact-telegram.svg" width="170" alt="Telegram @vhcdevstack"></a>
+<a href="https://m.me/vnhai.04"><img src="./assets/contact-messenger.svg" width="170" alt="Facebook Messenger vnhai.04"></a>
+<a href="https://www.tiktok.com/@vanhai.204"><img src="./assets/contact-tiktok.svg" width="170" alt="TikTok @vanhai.204"></a>
+<a href="https://github.com/Vanhaicoder"><img src="./assets/contact-github.svg" width="170" alt="GitHub Vanhaicoder"></a>
+<a href="mailto:haihai23112004@gmail.com"><img src="./assets/contact-email.svg" width="170" alt="Gửi email cho Hai"></a>
